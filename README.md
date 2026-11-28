@@ -20,4 +20,4 @@ TypeScript · Python · Flutter/Dart · Supabase/PostgreSQL (RLS) · Cloudflare 
 
 English · Français · Bambara/Dioula · Moré
 
-**Open to full-time roles**, DMV area or remote. Reach me: ali@dakissaga.com · [LinkedIn](https://www.linkedin.com/in/ali-dakissaga-5b7241268)
+**Open to full-time roles**, DMV area or remote. Reach me: ali@dakissaga.com · [LinkedIn](https://www.linkedin.com/in/ali-dakissaga)
