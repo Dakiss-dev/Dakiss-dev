@@ -10,7 +10,7 @@ I ship full-stack products as sole engineer, directing coding agents (Claude Cod
 - **[nafolo](https://github.com/Dakiss-dev/nafolo)**: Telegram-to-Claude-Code bridge with persistent MEMORY.md state. I built it to run an engineering practice from behind a steering wheel; I use the pattern daily.
 - **[Shipping Hub](https://github.com/Dakiss-dev/Shipping-hub)**: package intake and shipment management for diaspora shipping operators. Flutter + Supabase PWA: auth, offline-tolerant sync, WhatsApp sharing. MVP in a 6-day sprint.
 - **[agent-receptionist-py](https://github.com/Dakiss-dev/agent-receptionist-py)**: the receptionist agent's brain in ~150 lines of Python: a Claude tool-use loop over real booking tools, built test-first, bilingual FR/EN.
-- **Case studies**: [SD Express](case-studies/sd-express.md): a live Ouagadougou shipping business migrated to owned Cloudflare infrastructure in 3 days · [Eau Shalom](case-studies/eau-shalom.md): a Flutter + Supabase business operating system run from two continents. With Shipping Hub, a trilogy of diaspora-logistics systems.
+- **Case studies**: [Club CHAHIFAD](case-studies/club-chahifad.md): a hotel near Ouagadougou goes from dead booking buttons to tracked requests and a staff board · [Mimi Designs](case-studies/mimi-designs.md): a crochet brand site whose sign-up survey changed how the course is paid · [SD Express](case-studies/sd-express.md): a live Ouagadougou shipping business migrated to owned Cloudflare infrastructure in 3 days · [Eau Shalom](case-studies/eau-shalom.md): a Flutter + Supabase business operating system run from two continents. SD Express, Eau Shalom and Shipping Hub make a trilogy of diaspora-logistics systems.
 
 ## Stack
 
